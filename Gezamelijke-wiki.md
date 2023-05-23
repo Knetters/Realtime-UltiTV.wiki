@@ -1,4 +1,5 @@
 ## Bouwen
+### Week 2
 Deze sprint was gefocused op het thema real time. Ik heb een socket.io connectie gemaakt aan de server kant. Hierin wordt er kekeken of er er gebruiker is die verbinding maakt en wanneer de verbinding weer verbroken wordt. Ook wordt de geschiedenis van de verstuurde elementen met de data daarin bewaard in een array zodat die niet verloren gaat. Hier is het stukje code aan de server kant:
 
 ```javascript
