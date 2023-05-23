@@ -26,3 +26,22 @@ io.on("connection", (socket) => {
   });
 });
 ```
+
+Op de website wordt er een formulier ingevuld wat doormiddel van client side JavaScript met een socketverbinding naar de server gestuurd kan worden. Tegelijkertijd wordt de data in een geformateerd element gezet wat terug gestuurd wordt naar de HTML. Zo wordt het form uitgelezen met io:
+
+```javascript
+function submitForm(event) {
+  event.preventDefault();
+
+  const teamScored = document.getElementById("teamScored").value;
+  const playerScore = document.getElementById("playerScored").value;
+  const playerAssist = document.getElementById("playerAssist").value;
+  const playerPasses = document.getElementById("playerPasses").value;
+
+  socket.emit("playerScore", { team: teamScored, score: playerScore, assist: playerAssist, passes: playerPasses });
+
+  document.getElementById("teamScored").value = "";
+  document.getElementById("playerScored").value = "";
+  document.getElementById("playerAssist").value = "";
+  document.getElementById("playerPasses").value = "";
+}```
