@@ -47,4 +47,7 @@ function submitForm(event) {
   document.getElementById("playerPasses").value = "";
 }
 ```
+Hier is te zien hoe de data in de server wordt ontvangen doormiddel van een socket connectie.
+
+### Week 3
 ![image](https://github.com/Knetters/Realtime-UltiTV/assets/60781257/a5d48129-2ab3-4042-98cf-0ebbdc0919ab)
