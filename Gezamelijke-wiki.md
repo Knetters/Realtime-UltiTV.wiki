@@ -85,3 +85,9 @@ if (gridItems) {
   });
 });
 ```
+
+## Testen
+Op dinsdag 30-05 hebben we een kleine test gedaan. Ook al is het project niet volledig getest. 
+
+## Integreren
+We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van railway kunnen we de server omgeving runnen samen met socket.io en kunnen we een live versie van ons project publiceren.
