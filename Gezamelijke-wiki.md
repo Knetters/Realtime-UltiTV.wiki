@@ -64,7 +64,24 @@ Hier is te zien hoe de data in de server wordt ontvangen doormiddel van een sock
 Alle data wordt ook naar de server gestuurd en in de geschiedenis bewaard. Hier is te zien hoe de data naar de server verstuurd wordt.
 <img width="1040" alt="Screenshot 2023-05-31 at 10 42 25" src="https://github.com/Knetters/Realtime-UltiTV/assets/60781257/360bbaa8-508f-4c70-9be4-e1ac81e2f51b">
 
-Op deze manier kan ik uit een list aan de serverkant gegevens ophalen met socket.io en die in de geschiedenis zetten: 
+Op deze manier kan je uit een list aan de serverkant gegevens ophalen met socket.io en die in de geschiedenis zetten: 
 ```javascript
 socket.on("scoreHistory", (history) => {
+```
+
+Doormiddel van het field kan je aanklikken waar de disc naartoe gegooid wordt en hoe veel passes er gegooid worden in een punt. In het ontwerp telde het veld met de gebruiker mee wanneer er op een onderdeel van het veld geklikt werd. Aan de client side is dit zo gemaakt:
+```javascript
+if (gridItems) {
+  gridItems.forEach((gridItem, index) => {
+    gridItem.addEventListener('click', () => {
+      clickCount++;
+      if (clickCount === 1) {
+        gridItem.textContent = "start";
+      } else {
+        gridItem.textContent = clickCount - 1;
+      }
+    playerPassesInput.value = clickCount - 1;
+    lastClickedIndex = index;
+  });
+});
 ```
