@@ -87,7 +87,9 @@ if (gridItems) {
 ```
 
 ## Testen
-Op dinsdag 30-05 hebben we een kleine test gedaan. Ook al is het project niet volledig getest. 
+Op dinsdag 30-05 hebben we een kleine test gedaan. Ook al is het project niet volledig getest. Omdat we veel ultimate wedstrijden gespeeld hebben heb je als maker van een score systeem ook al een beter beeld. Zo moet er een betere turnover knop komen omdat die vaker voorkomen dan je denkt. Het veld waar je paast naar spelers moet visueel beter. En misschien ook anders. 
+
+We kwamen er achter dat de positie van de spelers omwisselt wanneer er een punt gemaakt wordt dus je zou het veld ook moeten kunnen omdraaien als je twee kanten maakt. Er zijn issues gemaakt van alle onderdelen die we door middel van het testen gevonden hebben.
 
 ## Integreren
 We hebben in één branch gewerkt. Omdat we meestal allemaal in een eigen partial werkte ging dit met weinig merge conflicten. GitHub zorgt er dus voor dat we onze code op één plek kunnen zetten. Doormiddel van railway kunnen we de server omgeving runnen samen met socket.io en kunnen we een live versie van ons project publiceren.
