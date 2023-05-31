@@ -4,8 +4,8 @@ Wij hebben er voor gekozen om zelf een user story te maken aan de hand van real 
 We hebben gekeken welke states onze melding zou hebben. Daarbij moesten we ook weten wat er allemaal in de melding zou gaan komen. We willen graag de naam van de persoon die gescoord heeft, de assist, het aantal pases en het aantal turnover. We willen ook laten zien op welk moment van de wedstrijd het punt gemaakt is. Daarbij hoort ook een formulier waar je dat allemaal kan invullen. Dit allemaal moest eerst ontworpen worden.
 
 Hier is te zien hoe we hebben nagedacht over de verschillende states binnen het project:
-<img width="1040" alt="image" src="https://github.com/Knetters/Realtime-UltiTV/assets/60781257/fcbb958d-d8d1-48e0-95d1-498e29288b18">
 
+<img width="1040" alt="image" src="https://github.com/Knetters/Realtime-UltiTV/assets/60781257/fcbb958d-d8d1-48e0-95d1-498e29288b18">
 
 ## Ontwerpen
 
@@ -61,4 +61,5 @@ function submitForm(event) {
 Hier is te zien hoe de data in de server wordt ontvangen doormiddel van een socket connectie.
 
 ### Week 3
+Alle data wordt ook naar de server gestuurd en in de geschiedenis bewaard. Hier is te zien hoe de data naar de server verstuurd wordt.
 ![image](https://github.com/Knetters/Realtime-UltiTV/assets/60781257/a5d48129-2ab3-4042-98cf-0ebbdc0919ab)
