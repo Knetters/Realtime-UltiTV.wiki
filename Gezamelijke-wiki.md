@@ -62,4 +62,4 @@ Hier is te zien hoe de data in de server wordt ontvangen doormiddel van een sock
 
 ### Week 3
 Alle data wordt ook naar de server gestuurd en in de geschiedenis bewaard. Hier is te zien hoe de data naar de server verstuurd wordt.
-![image](https://github.com/Knetters/Realtime-UltiTV/assets/60781257/a5d48129-2ab3-4042-98cf-0ebbdc0919ab)
+<img width="1040" alt="Screenshot 2023-05-31 at 10 42 25" src="https://github.com/Knetters/Realtime-UltiTV/assets/60781257/360bbaa8-508f-4c70-9be4-e1ac81e2f51b">
