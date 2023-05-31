@@ -1,3 +1,14 @@
+## Analyseren
+Wij hebben er voor gekozen om zelf een user story te maken aan de hand van real time data. Een commentator wil door middel van een melding zien door wie er een punt gemaakt is wanneer de score wordt ingevoerd. Hiervoor gebruik je socket.io en stuur je real time data naar een andere pagina. 
+
+We hebben gekeken welke states onze melding zou hebben. Daarbij moesten we ook weten wat er allemaal in de melding zou gaan komen. We willen graag de naam van de persoon die gescoord heeft, de assist, het aantal pases en het aantal turnover. We willen ook laten zien op welk moment van de wedstrijd het punt gemaakt is. Daarbij hoort ook een formulier waar je dat allemaal kan invullen. Dit allemaal moest eerst ontworpen worden.
+
+Hier is te zien hoe we hebben nagedacht over de verschillende states binnen het project:
+<img width="1040" alt="image" src="https://github.com/Knetters/Realtime-UltiTV/assets/60781257/fcbb958d-d8d1-48e0-95d1-498e29288b18">
+
+
+## Ontwerpen
+
 ## Bouwen
 ### Week 2
 Deze sprint was gefocused op het thema real time. Ik heb een socket.io connectie gemaakt aan de server kant. Hierin wordt er kekeken of er er gebruiker is die verbinding maakt en wanneer de verbinding weer verbroken wordt. Ook wordt de geschiedenis van de verstuurde elementen met de data daarin bewaard in een array zodat die niet verloren gaat. Hier is het stukje code aan de server kant:
