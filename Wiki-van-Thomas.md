@@ -7,7 +7,10 @@ We besloten na te denken over alle verschillende states die de functionaliteit m
 Ik heb visueel niet heel veel ontworpen. Vooral Sanne en Milan hebben in deze sprint veel gedaan aan de visuele kant. Ik heb wel de data structuur aan de server kant ontworpen. Ik stuur data naar de server en ik heb goed moeten nadenken hoe en waar ik dat zet zodat het later weer kan worden opgehaald.
 
 ## Bouwen
-Ik ben veel bezig geweest met het bouwen. Het client side JavaScript bestand is 325 regels lang geworden! Een groot deel daarvan is socket.io wat de real time functionaliteit laat werken. Er wordt doormiddel van JavaScript data uit een formulier gehaald. Hier is te zien hoe ik de data met JavaScript uit het formulier haal:
+Ik ben veel bezig geweest met het bouwen. Het client side JavaScript bestand is 325 regels lang geworden! Een groot deel daarvan is socket.io wat de real time functionaliteit laat werken. 
+
+### Code voorbeelden
+Er wordt doormiddel van JavaScript data uit een formulier gehaald. Hier is te zien hoe ik de data met JavaScript uit het formulier haal:
 ```javascript
 // Submit the form and emit the "playerScore" event
 function submitForm(event) {
@@ -91,5 +94,36 @@ socket.on("scoreUpdate", (data) => {
   }
 });
 ```
+
+Om dit te laten werken heb je verbinding met de server nodig. Hier staat de server side code wat betreft socket.io. Je kan zien dat er een lijst gemaakt wordt met score geschiedenis. Zo kan de client de vorige score nog terug zien ook als de pagina ververst!
+```javascript
+// Define an array to store the score history
+const scoreHistory = [];
+
+// Socket.IO logic
+io.on("connection", (socket) => {
+  console.log("User connected");
+
+  // Send the score history to the newly connected client
+  socket.emit("scoreHistory", scoreHistory);
+
+  // Listen for the player score event
+  socket.on("playerScore", (score) => {
+    console.log("Player score data:", score); // Log the data being sent
+
+    // Add the score to the score history array
+    scoreHistory.push(score);
+
+    // Emit the player score to all connected clients
+    io.emit("scoreUpdate", score);
+  });
+
+  // Disconnect event
+  socket.on("disconnect", () => {
+    console.log("User disconnected");
+  });
+});
+```
+
 ## Testen
 ## Integreren
