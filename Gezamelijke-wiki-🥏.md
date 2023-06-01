@@ -8,6 +8,10 @@ Hier is te zien hoe we hebben nagedacht over de verschillende states binnen het 
 <img width="1040" alt="image" src="https://github.com/Knetters/Realtime-UltiTV/assets/60781257/fcbb958d-d8d1-48e0-95d1-498e29288b18">
 
 ## Ontwerpen
+In de ontwerpfase heeft Milan zich bezig gehouden met het design van de realtime melding en Sanne heeft in Figma een opzet gemaakt voor de "stats" pagina. Uiteindelijk zijn we met deze opzet de bouwfase in gegaan. Omdat de huisstijl al was bepaald in de vorige sprint is er niet heel veel veranderd aan de stijl. Er zijn wat partials toegevoegd om de score te kunnen doorgeven aan de commentator: een passes field, score form en algemene stats van de twee teams. Hieronder de eerste opzet in Figma. 
+
+<img width="692" alt="Scherm­afbeelding 2023-06-01 om 12 52 02" src="https://github.com/Knetters/Realtime-UltiTV/assets/112857444/299c1077-471e-4b67-b735-6de0a4e064e9">
+
 
 ## Bouwen
 ### Week 2
