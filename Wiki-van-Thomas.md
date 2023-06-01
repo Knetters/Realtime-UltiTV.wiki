@@ -5,6 +5,8 @@ We besloten na te denken over alle verschillende states die de functionaliteit m
 
 ## Ontwerpen
 Ik heb visueel niet heel veel ontworpen. Vooral Sanne en Milan hebben in deze sprint veel gedaan aan de visuele kant. Ik heb wel de data structuur aan de server kant ontworpen. Ik stuur data naar de server en ik heb goed moeten nadenken hoe en waar ik dat zet zodat het later weer kan worden opgehaald.
+![image](https://github.com/Knetters/Realtime-UltiTV/assets/60781257/53755d24-c5ca-4eca-8b75-e44fe91c88e2)
+
 
 ## Bouwen
 Ik ben veel bezig geweest met het bouwen. Het client side JavaScript bestand is 325 regels lang geworden! Een groot deel daarvan is socket.io wat de real time functionaliteit laat werken. 
