@@ -98,6 +98,7 @@ socket.on("scoreUpdate", (data) => {
 ```
 
 Om dit te laten werken heb je verbinding met de server nodig. Hier staat de server side code wat betreft socket.io. Je kan zien dat er een lijst gemaakt wordt met score geschiedenis. Zo kan de client de vorige score nog terug zien ook als de pagina ververst!
+### Score geschiedenis
 ```javascript
 // Define an array to store the score history
 const scoreHistory = [];
